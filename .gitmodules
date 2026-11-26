@@ -1,0 +1,3 @@
+[submodule "external/GREAD"]
+	path = external/GREAD
+	url = https://github.com/jeongwhanchoi/GREAD.git
