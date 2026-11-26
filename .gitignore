@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+/data/
+
+# Trained models
+/checkpoints/
+*.pt
+*.pth
+
+# Experiment tracking
+wandb/
+
+# Environment variables
+.env
